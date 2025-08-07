@@ -1,0 +1,187 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff0f5;
+  color: #333;
+}
+
+h1, h2 {
+  color: #d63384;
+  margin-bottom: 10px;
+}
+
+
+.personalInfo {
+  display: flex;
+  padding: 2%;
+}
+
+.details {
+  width: 50%;
+}
+
+.profilePicture {
+  display: flex;
+  flex-direction: row-reverse;
+  align-content: center;
+  width: 50%;
+}
+
+.picture {
+  width: 200px;
+  height: 200px;
+  align-self: center;
+  border-radius: 10%;
+}
+
+.container2 {
+  display: flex;
+  height: auto;
+  flex-direction: row;
+  background-color: #fff0f5;
+}
+
+.comment {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.comment form {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #f8d7e6;
+}
+
+.comment input,
+.comment textarea,
+.comment button {
+  margin-bottom: 30px;
+  padding: 8px;
+  border: 1px solid #f3c4d8;
+  border-radius: 4px;
+}
+
+.comment button {
+  background-color: #f48fb1;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact {
+  width: 50%;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #f8d7e6;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #f3c4d8;
+  border-radius: 4px;
+}
+
+.contact button {
+  background-color: #f48fb1;
+  color: white;
+  border: 1px solid #f3c4d8;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.print button {
+  width: 15%;
+  padding: 10px;
+  background-color: #f48fb1;
+  border-radius: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.print button:hover {
+  background-color: #e91e63; 
+}
+
+.contact button:hover {
+  background-color: #e91e63; 
+}
+
+.comment button:hover {
+  background-color: #e91e63; 
+}
+
+.aboutMe {
+  text-align: center;
+  background-color: #fff0f5;
+  padding: 1%;
+}
+
+.subContainer1,
+.subContainer2 {
+  display: flex;
+  height: auto;
+  padding: 1%;
+  background-color: #fff0f5;
+}
+
+.education,
+.skills,
+.experience,
+.projects {
+  width: 50%;
+}
+
+.print {
+  text-align: center;
+}
+
+@media print {
+  .container {
+    display: block;
+  }
+
+  .print {
+    display: none;
+  }
+
+  .container2 {
+    display: none;
+  }
+}
+
+
+.card1 {
+  background-color: #ffe6ef;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card {
+  min-height: 200px;
+  background-color: #ffe6ef;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
